@@ -147,14 +147,6 @@ Estudos focados em Engenharia de Software, Desenvolvimento Backend, APIs REST, b
 
 *(leitura técnica, documentação e comunicação sobre projetos)*
 
----
-
-<div align="center">
-
-### 📫 Vamos conversar?
-
-Estou em busca de uma oportunidade como **desenvolvedor júnior / estagiário backend**. Se meu trabalho fizer sentido para o seu time, ficarei feliz em conversar.
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,100:0D1117&height=100&section=footer" width="100%"/>
 
 </div>
