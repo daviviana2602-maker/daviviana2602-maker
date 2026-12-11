@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:6DB33F&height=230&section=header&text=Davi%20Fonseca%20Viana&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20e%20Spring%20Boot&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:6DB33F&height=230&section=header&text=Davi%20Fonseca%20Viana&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Development%20%7C%20Networking&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/daviviana2602-maker">
 <img src="https://img.shields.io/badge/GitHub-Portfólio-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -94,6 +94,20 @@ Estudante de Análise e Desenvolvimento de Sistemas com conhecimentos em desenvo
 </tr>
 </table>
 
+<tr>
+<td valign="top" width="33%">
+
+**🌐 Redes e Sistemas**
+- TCP/IP
+- IPv4
+- DNS / DHCP
+- VPN
+- TCP / UDP
+- Default Gateway
+- Windows 10/11
+- Active Directory (Fundamentals)
+
+
 ---
 
 ## 🚀 Projetos em Destaque
@@ -143,7 +157,7 @@ Estudos focados em Engenharia de Software, Desenvolvimento Backend, APIs REST, b
 ## 🌎 Idiomas
 
 <img src="https://img.shields.io/badge/Português-Nativo-6DB33F?style=for-the-badge">
-<img src="https://img.shields.io/badge/Inglês-Intermediário%2FAvançado-6DB33F?style=for-the-badge">
+<img src="https://img.shields.io/badge/Inglês - B2 certificado | Estudando para C1%2FAvançado-6DB33F?style=for-the-badge">
 
 *(leitura técnica, documentação e comunicação sobre projetos)*
 
