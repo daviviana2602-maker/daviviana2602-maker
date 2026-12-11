@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:6DB33F&height=230&section=header&text=Davi%20Fonseca%20Viana&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Development%20%7C%20Networking&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
@@ -38,6 +39,19 @@ Estudante de Análise e Desenvolvimento de Sistemas com conhecimentos em desenvo
 <tr>
 <td valign="top" width="33%">
 
+**🌐 Redes e Sistemas**
+- TCP/IP
+- IPv4
+- DNS / DHCP
+- VPN
+- TCP / UDP
+- Default Gateway
+- Windows 10/11
+- Active Directory (Fundamentals)
+
+</td>
+<td valign="top" width="33%">
+
 **🔧 Backend**
 - Java
 - Spring Boot
@@ -55,7 +69,9 @@ Estudante de Análise e Desenvolvimento de Sistemas com conhecimentos em desenvo
 - Hash de senhas
 
 </td>
-<td valign="top" width="33%">
+</tr>
+<tr>
+<td valign="top">
 
 **🧪 Testes**
 - JUnit 5
@@ -63,8 +79,6 @@ Estudante de Análise e Desenvolvimento de Sistemas com conhecimentos em desenvo
 - Testcontainers
 
 </td>
-</tr>
-<tr>
 <td valign="top">
 
 **🗄️ Banco de Dados**
@@ -74,17 +88,12 @@ Estudante de Análise e Desenvolvimento de Sistemas com conhecimentos em desenvo
 </td>
 <td valign="top">
 
-**🛠️ Ferramentas**
+**🛠️ Ferramentas e Frontend**
 - Docker / Docker Compose
 - RabbitMQ
 - Redis
 - Git / GitHub Actions
 - Swagger / OpenAPI
-
-</td>
-<td valign="top">
-
-**🎨 Frontend**
 - Vue.js 3
 - TypeScript
 - HTML5 / CSS3
@@ -93,20 +102,6 @@ Estudante de Análise e Desenvolvimento de Sistemas com conhecimentos em desenvo
 </td>
 </tr>
 </table>
-
-<tr>
-<td valign="top" width="33%">
-
-**🌐 Redes e Sistemas**
-- TCP/IP
-- IPv4
-- DNS / DHCP
-- VPN
-- TCP / UDP
-- Default Gateway
-- Windows 10/11
-- Active Directory (Fundamentals)
-
 
 ---
 
@@ -124,10 +119,9 @@ Simulação de plataforma bancária organizada por features, com foco em seguran
 - Modelagem de ledger para histórico financeiro completo e rastreamento de movimentações
 - Autenticação com JWT (Access e Refresh Tokens) utilizando Cookies HttpOnly e SameSite para proteção dos tokens, com logout e invalidação automática de sessões após alterações sensíveis
 - Schedulers para manutenção automática do sistema, incluindo recovery de mensagens da DLQ e limpeza de usuários, contas, senhas não verificadas e tokens expirados
-- Documentação Swagger/OpenAPI, Docker/Docker compose e Flyway
+- Documentação Swagger/OpenAPI, Docker/Docker Compose e Flyway
 
 🔗 [github.com/daviviana2602-maker/AtlasBank](https://github.com/daviviana2602-maker/AtlasBank)
-
 
 ### 🍰 CakeShop API
 
@@ -138,18 +132,18 @@ API REST para gerenciamento de loja, produtos e pedidos, com frontend próprio e
 - Autorização baseada em claims do Access Token, impedindo acesso indevido a recursos de terceiros e controle de autorização por recurso (ownership)
 - Gerenciamento de usuários e tratamento global de exceções com 25 códigos de erro padronizados, simplificando o consumo da API pelo frontend
 - 53 testes automatizados com JUnit 5 e Mockito
-- Pipeline de CI com GitHub Actions, documentação Swagger/OpenAPI, Docker/Docker compose e Flyway
+- Pipeline de CI com GitHub Actions, documentação Swagger/OpenAPI, Docker/Docker Compose e Flyway
 
 🔗 [github.com/daviviana2602-maker/CakeShop-API](https://github.com/daviviana2602-maker/CakeShop-API)
 
 <br/>
-
 
 ---
 
 ## 📚 Formação
 
 **Análise e Desenvolvimento de Sistemas** — UNIFRAN *(conclusão prevista: 08/2028)*
+
 Estudos focados em Engenharia de Software, Desenvolvimento Backend, APIs REST, bancos de dados relacionais e arquitetura de sistemas.
 
 ---
@@ -157,7 +151,7 @@ Estudos focados em Engenharia de Software, Desenvolvimento Backend, APIs REST, b
 ## 🌎 Idiomas
 
 <img src="https://img.shields.io/badge/Português-Nativo-6DB33F?style=for-the-badge">
-<img src="https://img.shields.io/badge/Inglês - B2 certificado | Estudando para C1%2FAvançado-6DB33F?style=for-the-badge">
+<img src="https://img.shields.io/badge/Inglês-B2%20Certificado%20%7C%20Estudando%20para%20C1-6DB33F?style=for-the-badge">
 
 *(leitura técnica, documentação e comunicação sobre projetos)*
 
