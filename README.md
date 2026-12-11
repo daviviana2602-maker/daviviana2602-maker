@@ -23,7 +23,9 @@
 
 ## 👨‍💻 Sobre mim
 
-Estudante de Análise e Desenvolvimento de Sistemas com conhecimentos em desenvolvimento backend, redes de computadores e ambientes Windows. Tenho experiência prática com Java, Spring Boot, APIs REST, bancos de dados e ferramentas de desenvolvimento, além de conhecimentos em troubleshooting e diagnóstico de redes. Busco minha primeira oportunidade profissional na área de Tecnologia da Informação (TI), com interesse em suporte técnico, desenvolvimento, infraestrutura e redes.
+Estudante de Análise e Desenvolvimento de Sistemas na UNIFRAN, com conhecimentos em redes de computadores, ambientes Windows e desenvolvimento backend.
+Tenho experiência prática desenvolvendo aplicações com Java e Spring Boot, APIs REST, bancos de dados relacionais e ferramentas de desenvolvimento. Também possuo conhecimentos em troubleshooting, diagnóstico de redes e fundamentos de sistemas.
+Busco minha primeira oportunidade profissional na área de TI, com foco em suporte técnico e troubleshooting, aproveitando minha experiência em desenvolvimento de software e meus conhecimentos em redes e sistemas.
 
 ---
 
